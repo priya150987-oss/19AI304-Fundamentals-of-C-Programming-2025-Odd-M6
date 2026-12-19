@@ -32,8 +32,61 @@ To develop a C program using the static storage class in a function with a param
   Repeat Step 6 for all function calls.
 ### Step 8:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Arithmetic operation functions
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int multiply(int a, int b) {
+    return a * b;
+}
+
+int divide(int a, int b) {
+    return a / b;
+}
+
+int main() {
+    int num1, num2, choice;
+
+    // Array of function pointers matching int (*)(int, int)
+    int (*operations[4])(int, int) = {add, subtract, multiply, divide};
+
+    printf("Enter first integer: ");
+    scanf("%d", &num1);
+
+    printf("Enter second integer: ");
+    scanf("%d", &num2);
+
+    printf("\nSelect an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice (1-4): ");
+    scanf("%d", &choice);
+
+    if (choice >= 1 && choice <= 4) {
+        // Guard against division by zero when division (choice 4) is selected
+        if (choice == 4 && num2 == 0) {
+            printf("Error: Division by zero is not allowed.\n");
+        } else {
+            int result = operations[choice - 1](num1, num2);
+            printf("Result: %d\n", result);
+        }
+    } else {
+        printf("Invalid choice! Please select a number between 1 and 4.\n");
+    }
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/38d9db46-3a14-44fc-b43a-c3714ec4adc2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -78,8 +131,61 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the result.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Arithmetic operation functions
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int multiply(int a, int b) {
+    return a * b;
+}
+
+int divide(int a, int b) {
+    return a / b;
+}
+
+int main() {
+    int num1, num2, choice;
+
+    // Array of function pointers matching int (*)(int, int)
+    int (*operations[4])(int, int) = {add, subtract, multiply, divide};
+
+    printf("Enter first integer: ");
+    scanf("%d", &num1);
+
+    printf("Enter second integer: ");
+    scanf("%d", &num2);
+
+    printf("\nSelect an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice (1-4): ");
+    scanf("%d", &choice);
+
+    if (choice >= 1 && choice <= 4) {
+        // Guard against division by zero when division (choice 4) is selected
+        if (choice == 4 && num2 == 0) {
+            printf("Error: Division by zero is not allowed.\n");
+        } else {
+            int result = operations[choice - 1](num1, num2);
+            printf("Result: %d\n", result);
+        }
+    } else {
+        printf("Invalid choice! Please select a number between 1 and 4.\n");
+    }
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/9a78d888-69a0-4f6e-bc4b-2c6d608d4e89" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -122,8 +228,61 @@ Thus, the program was implemented and executed successfully, and the required ou
   - **Step 9.2:** If employee salary equals `high`, print employee number, name, and salary.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Arithmetic operation functions
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int multiply(int a, int b) {
+    return a * b;
+}
+
+int divide(int a, int b) {
+    return a / b;
+}
+
+int main() {
+    int num1, num2, choice;
+
+    // Array of function pointers matching int (*)(int, int)
+    int (*operations[4])(int, int) = {add, subtract, multiply, divide};
+
+    printf("Enter first integer: ");
+    scanf("%d", &num1);
+
+    printf("Enter second integer: ");
+    scanf("%d", &num2);
+
+    printf("\nSelect an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice (1-4): ");
+    scanf("%d", &choice);
+
+    if (choice >= 1 && choice <= 4) {
+        // Guard against division by zero when division (choice 4) is selected
+        if (choice == 4 && num2 == 0) {
+            printf("Error: Division by zero is not allowed.\n");
+        } else {
+            int result = operations[choice - 1](num1, num2);
+            printf("Result: %d\n", result);
+        }
+    } else {
+        printf("Invalid choice! Please select a number between 1 and 4.\n");
+    }
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/3c20e0e4-d924-4d09-a698-7fbdc7762f52" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,8 +324,61 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the calculated age (years, months, and days) in the `main` function.
 ### Step 9:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Arithmetic operation functions
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int multiply(int a, int b) {
+    return a * b;
+}
+
+int divide(int a, int b) {
+    return a / b;
+}
+
+int main() {
+    int num1, num2, choice;
+
+    // Array of function pointers matching int (*)(int, int)
+    int (*operations[4])(int, int) = {add, subtract, multiply, divide};
+
+    printf("Enter first integer: ");
+    scanf("%d", &num1);
+
+    printf("Enter second integer: ");
+    scanf("%d", &num2);
+
+    printf("\nSelect an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice (1-4): ");
+    scanf("%d", &choice);
+
+    if (choice >= 1 && choice <= 4) {
+        // Guard against division by zero when division (choice 4) is selected
+        if (choice == 4 && num2 == 0) {
+            printf("Error: Division by zero is not allowed.\n");
+        } else {
+            int result = operations[choice - 1](num1, num2);
+            printf("Result: %d\n", result);
+        }
+    } else {
+        printf("Invalid choice! Please select a number between 1 and 4.\n");
+    }
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/731ae7ce-01b2-4688-a9eb-2399326a328d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -201,8 +413,61 @@ Thus, the program was implemented and executed successfully, and the required ou
   Access and print the same value using the pointer `ptr` in character format.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Arithmetic operation functions
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int multiply(int a, int b) {
+    return a * b;
+}
+
+int divide(int a, int b) {
+    return a / b;
+}
+
+int main() {
+    int num1, num2, choice;
+
+    // Array of function pointers matching int (*)(int, int)
+    int (*operations[4])(int, int) = {add, subtract, multiply, divide};
+
+    printf("Enter first integer: ");
+    scanf("%d", &num1);
+
+    printf("Enter second integer: ");
+    scanf("%d", &num2);
+
+    printf("\nSelect an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice (1-4): ");
+    scanf("%d", &choice);
+
+    if (choice >= 1 && choice <= 4) {
+        // Guard against division by zero when division (choice 4) is selected
+        if (choice == 4 && num2 == 0) {
+            printf("Error: Division by zero is not allowed.\n");
+        } else {
+            int result = operations[choice - 1](num1, num2);
+            printf("Result: %d\n", result);
+        }
+    } else {
+        printf("Invalid choice! Please select a number between 1 and 4.\n");
+    }
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/225c89da-2948-4ebe-a2b4-78a277d7291c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
